@@ -232,6 +232,7 @@ ros2 run operator_interface target_selection_publisher --ros-args -p target_id:=
 ros2 service call /mission/select_target messages/srv/SelectTarget "{target_id: 1}"
 ```
 
+
 ### Step 4.6: Clear Target / Resume Patrol
 To clear a locked target and resume patrol/IDLE:
 ```bash
